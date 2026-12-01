@@ -1,0 +1,61 @@
+
+body {
+	text-align:center;
+	margin-top:30px;
+	background:url(images/bkgrnd_greydots.png) #FFFFFF;
+	font-family:Verdana, Arial, Helvetica, sans-serif;
+	font-size:14px;
+	color:#333333;	
+}
+.rightm {
+	padding-left:2px;
+	vertical-align:top;
+}
+	
+.leftm {
+	vertical-align:top;
+	/*border-right:1px solid #000000;
+	border-left:1px solid #000000;
+	border-bottom:1px solid #000000;*/
+}
+td {
+	font-size:14px;
+	color:#000066;
+}
+.lefth {
+	height:19px;
+	width:213px;
+	font-size:14px;
+	color:#ffffff;
+	background: url(k_03.jpg);
+	border-bottom:1px solid #000000
+}
+.link {
+	font-size:11px;
+}
+.nav {
+	width:800px;
+	height:27px;
+	background: url(k_02.jpg);
+	text-align:right;
+	font-size:13px;
+}
+a {
+	color:#0066FF;
+	font-weight:bold;
+	text-decoration:none;
+}
+a:hover {
+	text-decoration:none;
+	color:#FF6600;
+}
+img {
+	border:0;
+}
+.suresh
+{
+border:1px solid #0066FF; 
+background:#FFFFFF;
+}
+p.small {line-height:90%}
+p.big {line-height:200%}
